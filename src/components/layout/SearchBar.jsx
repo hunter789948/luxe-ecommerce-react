@@ -8,6 +8,7 @@ import {
 import { Link, useNavigate } from "react-router-dom";
 
 import products from "../../data/products";
+import shopProducts from "../../data/shopProducts";
 
 export default function SearchBar({ onResultClick }) {
   const navigate = useNavigate();
@@ -27,7 +28,7 @@ export default function SearchBar({ onResultClick }) {
 
     const search = query.toLowerCase();
 
-    return products.filter((product) => {
+    return [...products, ...shopProducts].filter((product) => {
       return (
         product.name.toLowerCase().includes(search) ||
         product.subtitle.toLowerCase().includes(search) ||

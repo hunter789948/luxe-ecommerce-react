@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Share2, ChevronDown, ShoppingBag } from "lucide-react";
+import { Share2, ChevronDown, ShoppingBag, Heart } from "lucide-react";
 
 import WishlistCard from "../components/products/WishlistCard";
 
@@ -54,7 +54,7 @@ export default function Wishlist() {
     return (
       <section className="mx-auto flex min-h-[70vh] max-w-7xl flex-col items-center justify-center px-6 text-center">
         <div className="mb-6 flex h-24 w-24 items-center justify-center rounded-full bg-gray-100">
-          ❤️
+          <Heart size={36} className="text-[#006C49]" />
         </div>
 
         <h2 className="text-4xl font-bold">

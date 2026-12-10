@@ -12,6 +12,8 @@ import Wishlist from "./pages/Wishlist";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Profile from "./pages/Profile";
+import Sustainability from "./pages/Sustainability";
+import Journal from "./pages/Journal";
 import NotFound from "./pages/NotFound";
 
 export default function App() {
@@ -61,6 +63,16 @@ export default function App() {
           <Route
             path="/profile"
             element={<Profile />}
+          />
+
+          <Route
+            path="/sustainability"
+            element={<Sustainability />}
+          />
+
+          <Route
+            path="/journal"
+            element={<Journal />}
           />
 
         </Route>

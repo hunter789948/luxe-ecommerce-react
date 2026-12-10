@@ -13,12 +13,14 @@ import SearchBar from "./SearchBar";
 import MobileMenu from "./MobileMenu";
 
 import { useWishlist } from "../../context/WishlistContext";
+import { useCart } from "../../context/CartContext";
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
 
   const { wishlist } = useWishlist();
+  const { totalItems } = useCart();
 
   const navLinkClass = ({ isActive }) =>
     `transition-colors duration-200 ${
@@ -124,8 +126,11 @@ export default function Navbar() {
                 size={20}
                 className="text-[#006C49]"
               />
-
-              <span className="absolute right-2 top-2 h-2 w-2 rounded-full bg-red-500" />
+              {totalItems > 0 && (
+                <span className="absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#006C49] text-[11px] font-semibold text-white">
+                  {totalItems}
+                </span>
+              )}
             </Link>
 
             {/* Profile */}

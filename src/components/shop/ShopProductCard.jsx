@@ -22,7 +22,7 @@ export default function ShopProductCard({ product }) {
     product.sizes?.[0] || "One Size";
 
   const handleQuickAdd = () => {
-    addToCart(product, defaultSize, defaultColor, 1);
+    addToCart(product, 1, defaultSize, defaultColor);
   };
 
   return (
