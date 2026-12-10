@@ -6,6 +6,10 @@ button, a, input, select { outline-offset: 3px; }
 button, a { cursor: pointer; }
 
 @media (min-width: 1024px) {
+  main {
+    width: 100%;
+  }
+
   header > div {
     max-width: 1480px;
     width: 100%;
@@ -21,8 +25,9 @@ button, a { cursor: pointer; }
     width: 100%;
   }
 
-  main > div > section:not(:first-child) {
-    max-width: 1480px;
+  main > div > section:not(:first-child),
+  main > footer,
+  main > header {
     width: 100%;
   }
 }

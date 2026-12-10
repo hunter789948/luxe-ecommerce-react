@@ -91,8 +91,8 @@ export default function Home() {
         <p className="mt-6 text-sm font-semibold uppercase tracking-[0.2em] text-gray-400">The Design Review</p>
       </section>
 
-      <section className="bg-[#12382d] text-white">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 px-6 py-14 md:flex-row lg:px-8">
+      <section className="w-full bg-[#12382d] text-white">
+        <div className="mx-auto flex max-w-[1480px] flex-col items-center justify-between gap-8 px-6 py-14 md:flex-row lg:px-10">
           <div><p className="text-xs font-semibold uppercase tracking-[0.28em] text-white/60">LUXE journal</p><h2 className="mt-3 text-3xl font-semibold">Private previews, new arrivals.</h2></div>
           {subscribed ? <p className="rounded-full bg-white/10 px-6 py-4 text-sm font-semibold">You are on the list.</p> : (
             <form onSubmit={handleSubscribe} className="flex w-full max-w-md rounded-full bg-white p-1.5">
@@ -102,8 +102,8 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className="bg-[#0a1e18] text-white">
-        <div className="mx-auto max-w-7xl px-6 py-12 lg:px-8">
+      <footer className="w-full bg-[#0a1e18] text-white">
+        <div className="mx-auto max-w-[1480px] px-6 py-12 lg:px-10">
           <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
             <div><p className="text-2xl font-bold tracking-[0.28em]">LUXE</p><p className="mt-4 max-w-xs text-sm leading-6 text-white/55">Objects of lasting beauty for a considered life.</p></div>
             {[["Shop", ["New arrivals", "Apparel", "Accessories", "Objects"]], ["Service", ["Contact", "Delivery", "Returns", "Care"]], ["Company", ["Our story", "Journal", "Sustainability", "Legal"]]].map(([title, links]) => (
