@@ -19,7 +19,7 @@ export default function Profile() {
   const guest = { name: "Amelia Hart", email: "amelia.hart@example.com" };
 
   return (
-    <section className="min-h-[calc(100vh-80px)] bg-[#f7f8f6] py-10 lg:py-14">
+    <section className="min-h-[calc(100vh-80px)] w-full bg-[#f7f8f6] py-10 lg:py-14">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mb-8 flex items-end justify-between">
           <div><p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#006C49]">Guest account</p><h1 className="mt-2 text-4xl font-semibold tracking-tight">Welcome back, Amelia</h1></div>

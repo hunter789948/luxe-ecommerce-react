@@ -5,7 +5,7 @@ import shopProducts from "../data/shopProducts";
 export default function Sustainability() {
   return (
     <div>
-      <section className="relative min-h-[620px] overflow-hidden bg-[#dfe8df] lg:min-h-[680px]">
+      <section className="relative w-full min-h-[620px] overflow-hidden bg-[#dfe8df] lg:min-h-[680px]">
         <img src={shopProducts[3].image1} alt="Artisanal home objects" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#10251e]/90 via-[#10251e]/45 to-transparent" />
         <div className="relative mx-auto flex min-h-[620px] max-w-7xl items-center px-6 lg:min-h-[680px] lg:px-8">
