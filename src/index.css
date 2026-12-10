@@ -4,3 +4,21 @@ html { scroll-behavior: smooth; }
 body { margin: 0; min-width: 320px; color: #111827; background: #fff; font-family: Inter, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
 button, a, input, select { outline-offset: 3px; }
 button, a { cursor: pointer; }
+
+@media (min-width: 1024px) {
+  header > div {
+    max-width: 1480px;
+  }
+
+  main > div > section:first-child {
+    height: clamp(620px, 52vw, 760px);
+  }
+
+  main > div > section:first-child > div.relative {
+    max-width: 1280px;
+  }
+
+  main > div > section:not(:first-child) {
+    max-width: 1480px;
+  }
+}

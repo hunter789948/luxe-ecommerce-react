@@ -25,7 +25,7 @@ export default function Home() {
 
   return (
     <div className="overflow-hidden">
-      <section className="relative mx-auto min-h-[620px] max-w-[1600px] overflow-hidden bg-[#e8ede8] lg:min-h-[700px]">
+      <section className="relative mx-auto w-full min-h-[620px] overflow-hidden bg-[#e8ede8] lg:w-[calc(100%-48px)] lg:max-w-[1480px] lg:min-h-[700px] lg:rounded-2xl">
         <img src={shopProducts[2].image1} alt="Verdant Blazer collection" className="absolute inset-0 h-full w-full object-cover object-[68%_35%]" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/25 to-transparent" />
         <div className="relative mx-auto flex min-h-[620px] max-w-7xl items-center px-6 lg:min-h-[700px] lg:px-8">
